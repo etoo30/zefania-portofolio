@@ -40,7 +40,7 @@ export default function App() {
           <div className="vessel" data-unit data-on>
             <i data-port="in" style={{ left: '50%', top: '50%' }} />
             <span className="nozzle top" />
-            <div className="glass"><img src={portrait} alt="Zefania smiling in a graduation cap, batik and lace kebaya, and a gold cum laude sash" fetchPriority="high" /></div>
+            <div className="glass"><img src={formal} alt="Zefania smiling in her blue Diponegoro University blazer" fetchPriority="high" /></div>
             <span className="nozzle bottom" />
             <i data-port="out" style={{ left: '50%', top: '100%' }} />
           </div>
@@ -146,7 +146,7 @@ export default function App() {
             </div>
             <p className="place">{person.first} {person.middle} {person.last}, {person.place}</p>
           </div>
-          <img className="stand" src={formal} alt="Zefania with arms crossed in her Diponegoro University blazer" loading="lazy" />
+          <img className="stand" src={portrait} alt="Zefania in a graduation cap, batik and lace kebaya and gold cum laude sash, holding a Universitas Diponegoro diploma folder" loading="lazy" />
         </section>
       </main>
       <Viewer file={cert} onFile={setCert} />
